@@ -1,27 +1,24 @@
 {
 	"name": "flarum-lang/spanish-mexico",
+	"description": "Spanish (Mexico) Language Pack for Flarum",
 	"type": "flarum-extension",
-	"description": "Spanish (Mexico) language pack for Flarum.",
-	"homepage": "https://github.com/flarum-lang/spanish-mexico",
 	"keywords": [
-		"locale",
-		"flarum",
-		"flarum-locale",
-		"es_MX-locale",
-		"spanish-mexico-locale",
-		"spanish-mexico"
+		"flarum-locale"
 	],
+	"homepage": "https://github.com/flarum-lang/spanish-mexico",
 	"license": "MIT",
 	"support": {
 		"issues": "https://github.com/flarum-lang/spanish-mexico/issues",
+		"forum": "https://discuss.flarum.org/d/40183",
 		"source": "https://github.com/flarum-lang/spanish-mexico"
 	},
 	"require": {
 		"flarum/core": "^1.7"
 	},
-	"minimum-stability": "dev",
-	"prefer-stable": true,
 	"extra": {
+		"branch-alias": {
+			"dev-master": "1.x-dev"
+		},
 		"flarum-extension": {
 			"title": "Spanish (Mexico)",
 			"category": "language",
@@ -33,13 +30,7 @@
 		},
 		"flarum-locale": {
 			"code": "es_MX",
-			"title": "Spanish (Mexico)"
-		},
-		"extiverse": {
-			"discuss": ""
-		},
-		"branch-alias": {
-			"dev-master": "1.x-dev"
+			"title": "Español (México)"
 		}
 	}
 }
